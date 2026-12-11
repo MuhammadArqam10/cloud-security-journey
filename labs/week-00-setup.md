@@ -4,7 +4,7 @@
 I came into this course with basic knowledge of Linux, Nmap, Wireshark, networking, protocols and how the web works. This week was about building a safe lab to practise in.
 
 ## What I built
-- A virtual machine in VMware Workstation running Ubuntu Server 24.04.1 LTS. I downloaded the ISO from ubuntu.com and chose the LTS release because it gets security updates for years.
+- A virtual machine in VMware Workstation running Ubuntu Server 26.04.1 LTS. I downloaded the ISO from ubuntu.com and chose the LTS release because it gets security updates for years.
 - A snapshot named "clean-with-ssh-server-2026-12-10", taken on 2026-12-10, so I can roll back if an experiment breaks the system.
 - OpenSSH server, installed and listening on port 22 through ssh.socket (checked with systemctl status ssh.socket and ss -tln).
 - This GitHub repo and an Obsidian vault for my notes.
